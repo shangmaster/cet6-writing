@@ -1,0 +1,1975 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CET-6 写作真题 · 9 套题目 + 范文 + 全译</title>
+<meta name="description" content="2025—2026 六级写作真题 9 套：英文原题、题目翻译、参考范文、范文翻译、审题要点、句型库与通用骨架。单页、离线可用。">
+<meta name="theme-color" content="#f5f1e8">
+<meta name="format-detection" content="telephone=no">
+<style>
+/* ===========================================================
+   CET-6 高频词汇通关手册 — 样式
+   纸感编辑风：暖纸底 + 砖红/墨绿双色 + 衬线标题
+   =========================================================== */
+
+/* ---------- 主题变量 ---------- */
+:root {
+  --bg:        #f5f1e8;
+  --bg-deep:   #ece5d6;
+  --surface:   #fffdf8;
+  --surface-2: #faf6ed;
+  --ink:       #1c1a17;
+  --ink-soft:  #3d3830;
+  --muted:     #75695a;
+  --line:      #e0d6c4;
+  --line-soft: #ece4d5;
+  --accent:    #b2451d;
+  --accent-2:  #0e5c55;
+  --accent-3:  #9a7b2f;
+  --good:      #2f6b3f;
+  --bad:       #a83232;
+  --star:      #c08a12;
+  --shadow-sm: 0 1px 2px rgba(60, 45, 25, .06), 0 2px 8px rgba(60, 45, 25, .05);
+  --shadow-md: 0 2px 6px rgba(60, 45, 25, .07), 0 14px 34px rgba(60, 45, 25, .09);
+  --radius:    14px;
+  --radius-sm: 9px;
+  --sans: "Inter", "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Songti SC", "Source Han Serif SC", serif;
+  --mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+[data-theme="dark"] {
+  --bg:        #14130f;
+  --bg-deep:   #0e0d0a;
+  --surface:   #1d1b16;
+  --surface-2: #232019;
+  --ink:       #f1ebdd;
+  --ink-soft:  #ded5c4;
+  --muted:     #a2977f;
+  --line:      #322d24;
+  --line-soft: #292520;
+  --accent:    #e0764b;
+  --accent-2:  #4fb3a5;
+  --accent-3:  #d3ab55;
+  --good:      #74b884;
+  --bad:       #e07a7a;
+  --star:      #e0b34a;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, .45), 0 18px 40px rgba(0, 0, 0, .5);
+}
+
+/* ---------- 基础 ---------- */
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* 背景微光 */
+.orbs {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+.orbs span {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: .5;
+}
+.orbs span:nth-child(1) {
+  width: 460px; height: 460px;
+  top: -180px; left: -120px;
+  background: radial-gradient(circle, rgba(178, 69, 29, .18), transparent 70%);
+}
+.orbs span:nth-child(2) {
+  width: 520px; height: 520px;
+  top: 34%; right: -220px;
+  background: radial-gradient(circle, rgba(14, 92, 85, .16), transparent 70%);
+}
+.orbs span:nth-child(3) {
+  width: 400px; height: 400px;
+  bottom: -160px; left: 32%;
+  background: radial-gradient(circle, rgba(154, 123, 47, .14), transparent 70%);
+}
+[data-theme="dark"] .orbs span { opacity: .32; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -.01em; }
+
+a { color: inherit; text-decoration: none; }
+
+button { font-family: inherit; cursor: pointer; }
+input, select { font-family: inherit; font-size: inherit; color: inherit; }
+
+::selection { background: rgba(178, 69, 29, .2); }
+
+.muted { color: var(--muted); }
+
+/* ---------- 顶栏 ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px clamp(16px, 4vw, 44px);
+  background: color-mix(in srgb, var(--bg) 86%, transparent);
+  backdrop-filter: blur(14px) saturate(1.2);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand { display: flex; align-items: center; gap: 11px; flex: 0 0 auto; }
+.brand-mark {
+  width: 36px; height: 36px;
+  display: grid; place-items: center;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+.brand-text { display: flex; flex-direction: column; line-height: 1.25; }
+.brand-text strong { font-size: 14px; letter-spacing: .01em; }
+.brand-text em { font-style: normal; font-size: 11px; color: var(--muted); letter-spacing: .04em; }
+
+.tabs {
+  display: flex;
+  gap: 2px;
+  margin-left: auto;
+  padding: 3px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar { display: none; }
+
+.tab {
+  position: relative;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 7px 15px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: color .18s, background .18s;
+}
+.tab:hover { color: var(--ink); }
+.tab.is-active {
+  background: var(--ink);
+  color: var(--bg);
+}
+.tab .badge {
+  display: inline-block;
+  min-width: 17px;
+  padding: 0 4px;
+  margin-left: 3px;
+  font-size: 10px;
+  line-height: 16px;
+  text-align: center;
+  border-radius: 99px;
+  background: var(--accent);
+  color: #fff;
+  vertical-align: 1px;
+}
+.tab.is-active .badge { background: var(--accent); color: #fff; }
+
+.icon-btn {
+  flex: 0 0 auto;
+  width: 34px; height: 34px;
+  display: grid; place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 15px;
+  transition: transform .2s, border-color .2s;
+}
+.icon-btn:hover { transform: rotate(180deg); border-color: var(--accent); }
+
+/* ---------- 主容器 ---------- */
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 4vw, 44px) 80px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 1.35fr .9fr;
+  gap: clamp(24px, 5vw, 64px);
+  align-items: center;
+  padding: clamp(40px, 7vw, 76px) 0 clamp(30px, 5vw, 52px);
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 11px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.hero h1 {
+  margin: 0 0 18px;
+  font-size: clamp(30px, 4.6vw, 50px);
+  line-height: 1.14;
+}
+.hero h1 b {
+  color: var(--accent);
+  font-weight: 600;
+  position: relative;
+}
+.hero h1 b::after {
+  content: "";
+  position: absolute;
+  left: -2px; right: -2px; bottom: .07em;
+  height: .3em;
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  z-index: -1;
+  border-radius: 2px;
+}
+
+.hero-sub {
+  margin: 0 0 26px;
+  max-width: 46ch;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.hero-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.btn {
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: transform .16s, background .18s, border-color .18s, color .18s, box-shadow .18s;
+}
+.btn:active { transform: translateY(1px) scale(.995); }
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+.btn-primary:hover { background: color-mix(in srgb, var(--accent) 86%, #000); }
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--ink-soft);
+}
+.btn-ghost:hover { border-color: var(--ink); color: var(--ink); }
+
+.btn-soft {
+  background: var(--surface-2);
+  border-color: var(--line);
+  color: var(--ink-soft);
+}
+.btn-soft:hover { border-color: var(--accent); color: var(--accent); }
+
+.hero-tip {
+  margin: 22px 0 0;
+  padding-left: 14px;
+  border-left: 2px solid var(--line);
+  font-family: var(--serif);
+  font-size: 14.5px;
+  color: var(--ink-soft);
+}
+.hero-tip b { color: var(--accent); font-weight: 600; }
+
+/* 进度环 */
+.hero-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+}
+
+.ring {
+  --p: 0;
+  width: 176px; height: 176px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  background:
+    conic-gradient(var(--accent) calc(var(--p) * 1%), var(--line-soft) 0);
+  position: relative;
+  transition: background .5s ease;
+}
+.ring::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, .05);
+}
+.ring-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.2;
+}
+.ring-inner strong {
+  font-family: var(--serif);
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -.02em;
+}
+.ring-inner span { font-size: 11px; letter-spacing: .12em; color: var(--muted); }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(84px, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: 300px;
+}
+.stat {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+.stat b {
+  display: block;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.stat span { font-size: 11px; color: var(--muted); letter-spacing: .06em; }
+
+/* ---------- 视图切换 ---------- */
+.view { display: none; padding-top: clamp(24px, 4vw, 40px); }
+.view.is-active { display: block; animation: rise .34s cubic-bezier(.2, .7, .3, 1); }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ---------- 工具条 ---------- */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.search {
+  position: relative;
+  flex: 1 1 300px;
+  min-width: 220px;
+}
+.search input {
+  width: 100%;
+  padding: 11px 38px 11px 36px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  outline: none;
+  transition: border-color .18s, box-shadow .18s;
+}
+.search input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.search input::-webkit-search-cancel-button { display: none; }
+.search-ico {
+  position: absolute;
+  left: 14px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  font-size: 15px;
+  pointer-events: none;
+}
+.search-clear {
+  position: absolute;
+  right: 8px; top: 50%;
+  transform: translateY(-50%);
+  width: 24px; height: 24px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1;
+}
+.search-clear:hover { color: var(--accent); }
+
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 12.5px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  transition: all .16s;
+}
+.chip:hover { border-color: var(--ink-soft); color: var(--ink); }
+.chip.is-active {
+  background: var(--accent-2);
+  border-color: var(--accent-2);
+  color: #fff;
+}
+
+.sortwrap {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.sortwrap select {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  padding: 7px 10px;
+  outline: none;
+}
+
+/* 字母索引 */
+.alpha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 4px 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed var(--line);
+}
+.alpha button {
+  min-width: 27px;
+  height: 27px;
+  padding: 0 6px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-family: var(--mono);
+  letter-spacing: .02em;
+  transition: all .15s;
+}
+.alpha button:hover { background: var(--surface); border-color: var(--line); color: var(--ink); }
+.alpha button.is-active {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.alpha button:disabled { opacity: .28; cursor: default; }
+.alpha button:disabled:hover { background: transparent; border-color: transparent; color: var(--muted); }
+
+.result-line {
+  margin: 0 0 14px;
+  font-size: 12.5px;
+  color: var(--muted);
+  letter-spacing: .02em;
+}
+.result-line span:first-child { color: var(--accent); font-weight: 600; }
+
+/* ---------- 单词卡片 ---------- */
+.word-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(268px, 1fr));
+  gap: 12px;
+}
+
+.wcard {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 17px 14px;
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.wcard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: color-mix(in srgb, var(--accent) 34%, var(--line));
+}
+.wcard.is-mastered { border-left: 3px solid var(--good); }
+.wcard.is-wrong { border-left: 3px solid var(--bad); }
+
+.wcard-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+
+.wcard h3 {
+  margin: 0;
+  font-size: 21px;
+  letter-spacing: -.015em;
+  line-height: 1.2;
+}
+.wcard .phon {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--muted);
+}
+/* ---------- 英美双音标 + 发音按钮 ---------- */
+.phons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 12px;
+  margin: 1px 0 0;
+}
+.phons.is-compact { gap: 4px 10px; }
+.ph-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 3px 2px 0;
+  border-radius: 6px;
+}
+.ph-tag {
+  display: inline-grid;
+  place-items: center;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 3px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--accent-2) 14%, transparent);
+  color: var(--accent-2);
+  font-size: 9.5px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: .02em;
+  line-height: 1;
+}
+.ph-ipa {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--muted);
+  letter-spacing: -.01em;
+}
+.phons.is-compact .ph-ipa { font-size: 11px; }
+.ph-play {
+  width: 20px; height: 20px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--line-soft);
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 9.5px;
+  line-height: 1;
+  transition: all .15s;
+  /* 移动端触摸目标放大到 30px，视觉仍是小圆点（用负外边距抵消占位） */
+  position: relative;
+}
+.ph-play::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+}
+.ph-play:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: scale(1.08);
+}
+.ph-play.is-playing {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+/* 闪卡正面音标行 */
+.flash-phon { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 2px; }
+.flash-phon .phons { justify-content: center; }
+.flash-phon .ph-ipa { font-size: 13px; }
+.flash-phon .ph-play { width: 24px; height: 24px; font-size: 11px; }
+
+.fb-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; width: 100%; }
+.flash-back .flash-phon { align-items: flex-start; }
+.flash-back .flash-phon .phons { justify-content: flex-start; }
+.flash-back .flash-phon .ph-ipa { font-size: 12px; }
+.flash-back .flash-phon .ph-play { width: 21px; height: 21px; font-size: 10px; }
+
+/* ---------- 派生词（卡片内） ---------- */
+.wderiv {
+  margin: 0;
+  padding-top: 9px;
+  border-top: 1px dashed var(--line-soft);
+}
+.wderiv-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 5px; }
+.wderiv-k {
+  color: var(--accent-2);
+  font-size: 10.5px;
+  letter-spacing: .04em;
+  font-weight: 600;
+}
+.wderiv-hint { font-size: 10px; color: var(--muted); font-style: italic; }
+.wderiv-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  display: grid;
+  gap: 3px;
+}
+.wderiv-list li {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 3px 6px;
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+.dv-w {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent);
+  border-bottom: 1px dotted color-mix(in srgb, var(--accent) 45%, transparent);
+  transition: color .14s, border-color .14s;
+}
+.dv-w:hover { color: var(--accent-2); border-color: var(--accent-2); }
+.dv-pos {
+  font-size: 10px;
+  font-style: italic;
+  color: var(--accent-3);
+  font-weight: 600;
+}
+.dv-cn { color: var(--muted); flex: 1 1 100%; }
+
+/* ---------- 派生词（闪卡内） ---------- */
+.flash-deriv {
+  display: block;
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 9px;
+  background: var(--surface);
+  border: 1px dashed var(--line);
+}
+.flash-deriv .fd-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+.flash-deriv .fd-k {
+  color: var(--accent-2);
+  font-size: 10.5px;
+  letter-spacing: .04em;
+  font-weight: 600;
+}
+.flash-deriv .fd-hint { font-size: 10px; color: var(--muted); font-style: italic; }
+.flash-deriv .fd-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  display: grid;
+  gap: 4px;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+.flash-deriv .fd-list li { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 7px; }
+.flash-deriv .dv-w { font-size: 12.5px; }
+
+.wcard .pos {
+  font-size: 11px;
+  font-style: italic;
+  color: var(--accent-2);
+  font-weight: 600;
+}
+
+.wcard .mean {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
+.wcard .ex {
+  margin: 2px 0 0;
+  padding-top: 9px;
+  border-top: 1px dashed var(--line-soft);
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.wcard .ex em {
+  display: block;
+  font-style: normal;
+  font-family: var(--serif);
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin-bottom: 2px;
+}
+
+/* 动词变化（卡片内） */
+.wforms {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin: 2px 0 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--surface-2);
+  border: 1px solid var(--line-soft);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.wforms-k {
+  color: var(--accent-3);
+  font-size: 10.5px;
+  letter-spacing: .04em;
+}
+.wforms b {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+.wforms-note {
+  color: var(--muted);
+  font-size: 10.5px;
+  margin-left: auto;
+  font-style: italic;
+}
+
+/* 词根（卡片内） */
+.wroot {
+  margin: 0;
+  padding-top: 9px;
+  border-top: 1px dashed var(--line-soft);
+  display: grid;
+  gap: 3px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.wroot-row {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 7px;
+  align-items: baseline;
+}
+.wroot-k {
+  color: var(--accent-2);
+  font-size: 10.5px;
+  letter-spacing: .04em;
+  font-weight: 600;
+}
+.wroot-split {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--ink-soft);
+  word-break: break-word;
+}
+
+.wcard-tools {
+  position: absolute;
+  top: 12px; right: 12px;
+  display: flex;
+  gap: 2px;
+  opacity: 0;
+  transition: opacity .18s;
+}
+.wcard:hover .wcard-tools,
+.wcard:focus-within .wcard-tools { opacity: 1; }
+
+.mini {
+  width: 26px; height: 26px;
+  display: grid; place-items: center;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  transition: all .15s;
+}
+.mini:hover { background: var(--surface-2); border-color: var(--line); color: var(--ink); }
+.mini.on { color: var(--star); }
+.mini.done { color: var(--good); }
+
+.loadmore-wrap { display: flex; justify-content: center; margin-top: 22px; }
+.loadmore-wrap .btn[hidden] { display: none; }
+
+/* ---------- 闪卡 ---------- */
+.flash-head { margin-bottom: 26px; }
+.flash-head h2 { margin: 0 0 6px; font-size: clamp(22px, 3vw, 30px); }
+.flash-head p { margin: 0; font-size: 13.5px; }
+
+.flash-stage {
+  display: flex;
+  align-items: center;
+  gap: clamp(6px, 2vw, 22px);
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.flash-nav {
+  flex: 0 0 auto;
+  width: 42px; height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 22px;
+  line-height: 1;
+  transition: all .18s;
+}
+.flash-nav:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+.flashcard {
+  flex: 1;
+  perspective: 1400px;
+  min-height: 430px;
+  cursor: pointer;
+  outline: none;
+}
+.flashcard:focus-visible { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent); border-radius: 18px; }
+
+.flash-inner {
+  position: relative;
+  width: 100%;
+  min-height: 430px;
+  display: grid;
+  /* 关键：列宽用 minmax(0,1fr)，否则隐藏的那一面会把卡片撑宽 */
+  grid-template-columns: minmax(0, 1fr);
+  transition: transform .62s cubic-bezier(.3, .8, .3, 1);
+  transform-style: preserve-3d;
+}
+.flashcard.flipped .flash-inner { transform: rotateY(180deg); }
+
+.flash-face {
+  /* 两面共用同一格：容器高度自动取两面中较高的那一面，内容永不被裁 */
+  grid-area: 1 / 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 28px 26px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.flash-back {
+  transform: rotateY(180deg);
+  background: var(--surface-2);
+  align-items: flex-start;
+  text-align: left;
+}
+
+.flash-tag {
+  position: absolute;
+  top: 14px; left: 16px;
+  font-size: 10.5px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.flash-front h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(30px, 6vw, 46px);
+  letter-spacing: -.02em;
+  line-height: 1.15;
+}
+.phon { font-family: var(--mono); color: var(--muted); font-size: 13px; margin: 0; }
+.flash-hint {
+  position: absolute;
+  bottom: 14px;
+  left: 0; right: 0;
+  margin: 0;
+  font-size: 11.5px;
+  color: var(--muted);
+  letter-spacing: .04em;
+}
+
+.flash-back .pos {
+  margin: 0;
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 600;
+  color: var(--accent-2);
+}
+.flash-back .meaning {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(18px, 2.6vw, 23px);
+  line-height: 1.45;
+  color: var(--ink);
+}
+.flash-back .example {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+.flash-back .example-cn {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* 闪卡内的动词变化 */
+.flash-forms {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 3px 10px;
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 9px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 12.5px;
+}
+.flash-forms .ff-k {
+  color: var(--accent-3);
+  font-size: 10.5px;
+  letter-spacing: .05em;
+}
+.flash-forms b {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+}
+
+/* 闪卡内的词根 */
+.flash-root {
+  display: block;
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 9px;
+  background: var(--surface);
+  border: 1px dashed var(--line);
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.flash-root .fr-row {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+.flash-root .fr-k {
+  flex: 0 0 30px;
+  color: var(--accent-2);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+.flash-root .fr-split {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--ink-soft);
+}
+.flash-back .flash-hint {
+  position: static;
+  margin-top: auto;
+  padding-top: 14px;
+  width: 100%;
+  text-align: left;
+  border-top: 1px dashed var(--line);
+  color: var(--muted);
+}
+
+.flash-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+  margin: 26px auto 0;
+  max-width: 780px;
+}
+.flash-progress {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 14px 0 0;
+  letter-spacing: .03em;
+}
+
+/* ---------- 测验 ---------- */
+.quiz-wrap { max-width: 720px; margin: 0 auto; }
+
+.quiz-top { margin-bottom: 16px; }
+.quiz-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-bottom: 8px;
+  letter-spacing: .03em;
+}
+.bar {
+  height: 5px;
+  background: var(--line-soft);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-3));
+  border-radius: 99px;
+  transition: width .35s cubic-bezier(.3, .8, .3, 1);
+}
+
+.quiz-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: clamp(20px, 4vw, 34px);
+  box-shadow: var(--shadow-md);
+}
+.quiz-kind {
+  margin: 0 0 10px;
+  font-size: 10.5px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+.quiz-card h3 {
+  margin: 0;
+  font-size: clamp(23px, 3.6vw, 31px);
+  line-height: 1.3;
+}
+.quiz-sub { margin: 6px 0 0; font-size: 12.5px; color: var(--muted); font-family: var(--mono); }
+
+.options {
+  display: grid;
+  gap: 9px;
+  margin-top: 22px;
+}
+.opt {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  text-align: left;
+  padding: 13px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--ink-soft);
+  font-size: 14px;
+  transition: all .16s;
+}
+.opt:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--surface);
+  transform: translateX(2px);
+}
+.opt .key {
+  flex: 0 0 auto;
+  width: 21px; height: 21px;
+  display: grid; place-items: center;
+  border-radius: 5px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+.opt.correct {
+  border-color: var(--good);
+  background: color-mix(in srgb, var(--good) 12%, var(--surface));
+  color: var(--ink);
+}
+.opt.correct .key { background: var(--good); color: #fff; border-color: var(--good); }
+.opt.wrong {
+  border-color: var(--bad);
+  background: color-mix(in srgb, var(--bad) 10%, var(--surface));
+}
+.opt.wrong .key { background: var(--bad); color: #fff; border-color: var(--bad); }
+.opt:disabled { cursor: default; }
+
+.quiz-feedback {
+  min-height: 22px;
+  margin: 14px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.quiz-feedback.ok { color: var(--good); }
+.quiz-feedback.no { color: var(--bad); }
+
+.quiz-foot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+.btn:disabled { opacity: .45; cursor: default; box-shadow: none; }
+.quiz-len {
+  margin-left: auto;
+  font-size: 12.5px;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.quiz-len select {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  padding: 6px 9px;
+  outline: none;
+}
+
+.quiz-summary {
+  margin-top: 20px;
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+}
+.quiz-summary h4 {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+}
+.quiz-summary p { margin: 0; font-size: 13.5px; color: var(--muted); }
+.quiz-summary b { color: var(--accent); }
+
+/* ---------- 错词本 ---------- */
+.wrong-actions { display: flex; gap: 9px; flex-wrap: wrap; margin-bottom: 18px; }
+
+.empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--muted);
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  font-size: 14px;
+}
+
+/* ---------- 短语 ---------- */
+.phrase-tools { margin-bottom: 18px; max-width: 340px; }
+.phrase-tools input {
+  width: 100%;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  outline: none;
+  transition: border-color .18s, box-shadow .18s;
+}
+.phrase-tools input:focus {
+  border-color: var(--accent-2);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-2) 14%, transparent);
+}
+
+.phrase-list { display: grid; gap: 26px; }
+
+.phrase-group h3 {
+  margin: 0 0 12px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+  letter-spacing: .02em;
+  color: var(--accent-2);
+}
+.phrase-group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 8px 18px;
+}
+.phrase-group li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  transition: border-color .16s, transform .16s;
+}
+.phrase-group li:hover { border-color: var(--line); transform: translateX(2px); }
+.phrase-group .ph { font-family: var(--serif); font-size: 15px; font-weight: 600; }
+.phrase-group .ph-cn { font-size: 12.5px; color: var(--accent); }
+.phrase-group .ph-ex { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+
+/* ---------- 页脚 ---------- */
+.foot {
+  position: relative;
+  z-index: 1;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 26px clamp(16px, 4vw, 44px) 46px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.foot p { margin: 4px 0; }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 880px) {
+  .hero { grid-template-columns: 1fr; gap: 30px; }
+  .hero-panel { flex-direction: row; justify-content: flex-start; flex-wrap: wrap; gap: 18px; }
+  .ring { width: 132px; height: 132px; }
+  .ring-inner strong { font-size: 25px; }
+  .stats { max-width: none; flex: 1; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .stat { padding: 8px 6px; }
+  .stat b { font-size: 16px; }
+  .brand-text em { display: none; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 14.5px; }
+  .topbar { flex-wrap: wrap; gap: 10px; padding: 10px 14px; }
+  /* 窄屏下标签栏横向滑动，不换行、不截断 */
+  .tabs {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+    justify-content: flex-start;
+    gap: 0;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+  .tab { padding: 8px 13px; font-size: 12.5px; }
+  .icon-btn { margin-left: auto; width: 38px; height: 38px; }
+  .word-grid { grid-template-columns: 1fr; }
+  .hero-panel { flex-direction: column; align-items: stretch; }
+  .stats { grid-template-columns: repeat(2, 1fr); max-width: none; }
+  .ring { align-self: center; }
+  .flash-stage { gap: 4px; }
+  .flash-nav { width: 38px; height: 38px; font-size: 19px; }
+  /* 手机上：两面各自定高、绝对叠放。背面内容多就自己滚，
+     不再因为"取两面较高者"把正面撑出大片空白 */
+  .flashcard { min-height: 0; }
+  .flash-inner {
+    display: block;
+    min-height: 0;
+    height: 340px;
+  }
+  .flash-face {
+    position: absolute;
+    inset: 0;
+    padding: 22px 18px;
+  }
+  .flash-back {
+    justify-content: flex-start;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .phrase-group ul { grid-template-columns: 1fr; }
+  .quiz-len { margin-left: 0; }
+  .toolbar { gap: 9px; }
+  .search { flex: 1 1 100%; }
+  .alpha { gap: 3px; }
+  .alpha button { min-width: 28px; height: 28px; font-size: 11.5px; }
+  .hero-tip { font-size: 13.5px; }
+  .wcard-tools { opacity: 1; }
+  /* 手机上触摸目标放大：小圆点保持视觉尺寸，点击热区 30px */
+  .ph-play { width: 24px; height: 24px; font-size: 11px; }
+  .ph-play::after { inset: -6px; }
+  .mini { width: 32px; height: 32px; font-size: 14px; }
+  .btn { padding: 11px 18px; }
+  .flash-actions { gap: 8px; }
+  .flash-actions .btn { flex: 1 1 calc(50% - 8px); }
+  .dv-w { padding: 3px 0; }
+  main { padding: 0 14px 60px; }
+  .foot { padding: 22px 14px 40px; }
+  /* 长单词不撑破卡片 */
+  .wcard h3 { font-size: 20px; word-break: break-word; }
+  .flash-front h3 { font-size: clamp(26px, 9vw, 38px); word-break: break-word; }
+  .quiz-card h3 { word-break: break-word; }
+  .phons { gap: 4px 9px; }
+}
+
+/* 极窄屏（320px / 老机型） */
+@media (max-width: 380px) {
+  .brand-text strong { font-size: 13px; }
+  .tab { padding: 7px 10px; font-size: 12px; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .flash-actions .btn { flex: 1 1 100%; }
+  .ph-ipa { font-size: 11px; }
+  .wroot-row { grid-template-columns: 28px 1fr; gap: 5px; }
+}
+
+/* 触摸设备：去掉 hover 位移，避免"点一下就跳" */
+@media (hover: none) {
+  .wcard:hover { transform: none; box-shadow: var(--shadow-sm); border-color: var(--line); }
+  .phrase-group li:hover { transform: none; }
+  .btn:hover { box-shadow: none; }
+  .ph-play:hover { transform: none; border-color: var(--line-soft); color: var(--muted); }
+  .ph-play:active { transform: scale(.92); border-color: var(--accent); color: var(--accent); }
+}
+
+/* ---------- 手机底部导航 ---------- */
+.mobile-nav { display: none; }
+
+@media (max-width: 640px) {
+  .mobile-nav {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 60;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--surface) 92%, transparent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line);
+    box-shadow: 0 -4px 18px rgba(60, 45, 25, .07);
+  }
+  .mnav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 6px 2px;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    border-radius: 10px;
+    transition: color .16s, background .16s;
+  }
+  .mnav-i { font-size: 16px; line-height: 1; }
+  .mnav-t {
+    font-size: 10.5px;
+    letter-spacing: .02em;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+  }
+  .mnav.is-active { color: var(--accent); background: color-mix(in srgb, var(--accent) 9%, transparent); }
+  .mnav-badge {
+    min-width: 14px;
+    padding: 0 3px;
+    font-size: 9px;
+    line-height: 13px;
+    text-align: center;
+    border-radius: 99px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  /* 底部导航不挡住页脚 */
+  body { padding-bottom: calc(62px + env(safe-area-inset-bottom)); }
+  .foot { padding-bottom: calc(28px + env(safe-area-inset-bottom)); }
+  .install-hint {
+    margin-top: 10px !important;
+    padding: 9px 12px;
+    border-radius: 9px;
+    background: var(--surface-2);
+    border: 1px dashed var(--line);
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  /* 闪卡操作按钮离底部导航远一点 */
+  .flash-actions { margin-bottom: 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    transition-duration: .001ms !important;
+  }
+}
+
+
+/* ================= 写作页专用 ================= */
+:root { --essay-scale: 1; }
+
+main { max-width: 1180px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 44px); }
+
+.fsgroup { display: flex; align-items: center; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+.fsgroup button { border: 0; background: none; color: var(--muted); font-size: 12px; padding: 4px 9px; border-radius: 999px; line-height: 1.3; }
+.fsgroup button:hover { color: var(--ink); background: var(--surface-2); }
+
+/* ---------- 卡片 ---------- */
+.essays { display: flex; flex-direction: column; gap: 22px; padding-bottom: 30px; }
+
+.ecard {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 22px 18px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow .2s, border-color .2s;
+}
+.ecard:hover { box-shadow: var(--shadow-md); }
+.ecard.is-done { border-left: 3px solid var(--good); }
+
+.ecard-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 9px; }
+.etag {
+  font-size: 11px; letter-spacing: .06em; padding: 3px 10px; border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent); font-weight: 600;
+}
+.etag-2 { background: color-mix(in srgb, var(--accent-2) 12%, transparent); color: var(--accent-2); }
+.ewords { font-size: 11.5px; color: var(--muted); letter-spacing: .04em; }
+.ecard-tools { margin-left: auto; display: flex; gap: 6px; flex: 0 0 auto; }
+
+.etopic {
+  margin: 0 0 12px; font-family: var(--serif); font-weight: 600;
+  font-size: calc(19px * var(--essay-scale)); line-height: 1.35;
+}
+
+.esent {
+  margin: 0 0 16px; padding: 12px 16px;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: color-mix(in srgb, var(--accent) 6%, var(--surface-2));
+  font-family: var(--serif); font-style: italic;
+  font-size: calc(15px * var(--essay-scale)); line-height: 1.7; color: var(--ink-soft);
+}
+.esent::before { content: "“"; }
+.esent::after { content: "”"; }
+
+.esec { margin: 0 0 15px; }
+.ek {
+  display: inline-block; font-size: 10.5px; letter-spacing: .16em; font-weight: 700;
+  color: var(--accent-3); text-transform: uppercase; margin-bottom: 6px;
+}
+.esec p { margin: 0; }
+
+.edir { font-size: calc(13px * var(--essay-scale)); line-height: 1.75; color: var(--muted); }
+.edir b { color: var(--accent); font-weight: 600; }
+
+.essay p, .essay-zh p {
+  margin: 0 0 .72em;
+  font-size: calc(15px * var(--essay-scale));
+  line-height: 1.85;
+  text-align: justify;
+}
+.essay p { font-family: var(--serif); color: var(--ink-soft); }
+.essay-zh p { color: var(--muted); font-size: calc(14px * var(--essay-scale)); line-height: 1.95; }
+.essay p:first-child::first-letter { /* 首句已在 blockquote 出现，正文不再做首字母特效 */ }
+
+/* 隐藏译文 */
+.cn-off .is-cn { display: none; }
+
+details.enote {
+  margin-top: 4px; border-top: 1px dashed var(--line); padding-top: 10px;
+}
+details.enote summary {
+  cursor: pointer; font-size: 12px; letter-spacing: .1em; color: var(--accent-3);
+  font-weight: 700; text-transform: uppercase; list-style: none;
+}
+details.enote summary::-webkit-details-marker { display: none; }
+details.enote summary::before { content: "▸ "; }
+details.enote[open] summary::before { content: "▾ "; }
+details.enote p {
+  margin: 8px 0 0; font-size: calc(13px * var(--essay-scale)); line-height: 1.8; color: var(--muted);
+}
+
+.ebtn {
+  flex: 0 0 auto; white-space: nowrap;
+  border: 1px solid var(--line); background: var(--surface); color: var(--muted);
+  font-size: 11.5px; padding: 4px 11px; border-radius: 999px; transition: all .16s;
+}
+.ebtn:hover { border-color: var(--ink-soft); color: var(--ink); }
+.ebtn.on { background: var(--good); border-color: var(--good); color: #fff; }
+
+.toast {
+  position: fixed; left: 50%; bottom: 34px; transform: translate(-50%, 18px);
+  background: var(--ink); color: var(--bg); font-size: 13px; padding: 9px 20px;
+  border-radius: 999px; opacity: 0; pointer-events: none; transition: all .25s; z-index: 90;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---------- 句型库 ---------- */
+.pgroup { margin-bottom: 26px; }
+.pgroup-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.pgroup-head h3 { margin: 0; font-size: 21px; }
+.pgroup-head span { font-size: 12.5px; color: var(--muted); }
+.plist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.plist li {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm);
+  padding: 14px 16px; box-shadow: var(--shadow-sm); transition: border-color .16s, transform .16s;
+}
+.plist li:hover { border-color: color-mix(in srgb, var(--accent) 34%, var(--line)); transform: translateY(-1px); }
+.plist .pen {
+  display: block; font-family: var(--serif); font-size: calc(15px * var(--essay-scale));
+  line-height: 1.7; color: var(--ink); margin-bottom: 6px;
+}
+.plist .pzh { font-size: 13px; line-height: 1.75; color: var(--muted); }
+.plist .psrc {
+  display: inline-block; margin-top: 8px; font-size: 11px; letter-spacing: .05em;
+  color: var(--accent-2); background: color-mix(in srgb, var(--accent-2) 10%, transparent);
+  padding: 2px 9px; border-radius: 999px;
+}
+
+/* ---------- 骨架页 ---------- */
+.framegrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 34px; }
+.fcard {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px; box-shadow: var(--shadow-sm); position: relative;
+}
+.fcard .fnum {
+  font-family: var(--serif); font-size: 34px; line-height: 1; color: color-mix(in srgb, var(--accent) 28%, transparent);
+  position: absolute; top: 12px; right: 16px; font-weight: 700;
+}
+.fcard h3 { margin: 0 0 4px; font-size: 17px; }
+.fcard .fmeta { font-size: 11.5px; letter-spacing: .06em; color: var(--accent); margin-bottom: 10px; }
+.fcard p { margin: 0; font-size: 13.5px; line-height: 1.85; color: var(--ink-soft); }
+
+.checkgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.chk { background: var(--surface-2); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 14px 16px; }
+.chk b { display: block; font-size: 14px; margin-bottom: 5px; }
+.chk span { font-size: 13px; line-height: 1.75; color: var(--muted); }
+
+.section-title { font-family: var(--serif); font-size: 24px; margin: 30px 0 14px; }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 880px) {
+  .framegrid { grid-template-columns: 1fr; }
+  .checkgrid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .ecard { padding: 16px 15px 14px; }
+  .ecard-tools { margin-left: 0; width: 100%; }
+  .esent { font-size: 14px; padding: 10px 13px; }
+  main { padding-bottom: 70px; }
+  .tabs { overflow-x: auto; }
+  .fsgroup { display: none; }
+}
+
+/* ---------- 打印 ---------- */
+@media print {
+  .topbar, .orbs, .toolbar, .hero-actions, .ecard-tools, .toast, .foot .no-print { display: none !important; }
+  body { background: #fff; color: #000; font-size: 10.5pt; }
+  .hero { border: 0; padding: 0 0 12pt; display: block; }
+  .hero h1 { font-size: 20pt; }
+  .essays { gap: 0; }
+  .ecard { break-before: page; page-break-before: always; border: 0; box-shadow: none; padding: 0; }
+  .ecard:first-child { break-before: auto; page-break-before: auto; }
+  .esent { background: #f4f1ea !important; }
+  details.enote { display: block; }
+  details.enote > p { display: block; }
+  .cn-off .is-cn { display: block !important; }
+}
+
+</style>
+</head>
+<body class="">
+<div class="orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="topbar">
+  <a class="brand" href="#top">
+    <span class="brand-mark">W6</span>
+    <span class="brand-text">
+      <strong>CET-6 写作真题</strong>
+      <em>9 套 · 题目 · 范文 · 全译</em>
+    </span>
+  </a>
+
+  <nav class="tabs" id="tabs" aria-label="功能切换">
+    <button class="tab is-active" data-view="papers">真题九套</button>
+    <button class="tab" data-view="patterns">句型库</button>
+    <button class="tab" data-view="frame">背诵骨架</button>
+  </nav>
+
+  <div class="fsgroup" title="正文字号">
+    <button id="fsDown" aria-label="缩小字号">A−</button>
+    <button id="fsUp" aria-label="放大字号">A+</button>
+  </div>
+
+  <button class="icon-btn" id="themeBtn" title="切换深色 / 浅色" aria-label="切换主题">
+    <span id="themeIcon">◐</span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- ===== 概览 ===== -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Writing Sprint</p>
+      <h1>九套真题，<br>其实只有<b>一个骨架</b>。</h1>
+      <p class="hero-sub">2025—2026 六场考试里的 9 套写作全在这：英文原题、题目翻译、参考范文、范文翻译、审题要点。九道题全是「首句续写」型——首句照抄、两句分层、一个例子、一次升华，写完就是 150 词以上。</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="heroStart">从最新一套开始</button>
+        <button class="btn btn-ghost" id="heroPatterns">先看句型库</button>
+      </div>
+      <p class="hero-tip" id="heroTip">—</p>
+    </div>
+
+    <div class="hero-panel">
+      <div class="ring" id="ring" style="--p:0">
+        <div class="ring-inner">
+          <strong id="ringNum">0%</strong>
+          <span>已背完</span>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>9</b><span>套真题</span></div>
+        <div class="stat"><b id="statWords">—</b><span>平均词数</span></div>
+        <div class="stat"><b id="statPatterns">—</b><span>可套句型</span></div>
+        <div class="stat"><b id="statDone">0</b><span>已背</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 真题 ===== -->
+  <section class="view is-active" id="view-papers">
+    <div class="toolbar">
+      <div class="search">
+        <span class="search-ico">⌕</span>
+        <input id="search" type="search" placeholder="搜句子 / 主题 / 关键词…" autocomplete="off">
+        <button class="search-clear" id="searchClear" hidden>×</button>
+      </div>
+      <div class="chips" id="filters">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="2025-06">2025 · 6</button>
+        <button class="chip" data-filter="2025-12">2025 · 12</button>
+        <button class="chip" data-filter="2026-06">2026 · 6</button>
+        <button class="chip" data-filter="done">已背</button>
+        <button class="chip" data-filter="todo">未背</button>
+      </div>
+      <label class="sortwrap" style="gap:8px">
+        <input type="checkbox" id="cnToggle" checked style="width:15px;height:15px;accent-color:var(--accent)">
+        <span>显示译文</span>
+      </label>
+      <button class="btn btn-ghost" id="printBtn" style="padding:7px 15px;font-size:12.5px">打印</button>
+    </div>
+
+    <p class="result-line"><span id="resultCount">0</span> 套 · <span id="resultHint"></span></p>
+
+    <div class="essays" id="essays"></div>
+  </section>
+
+  <!-- ===== 句型库 ===== -->
+  <section class="view" id="view-patterns">
+    <div class="flash-head" style="margin-bottom:22px">
+      <p class="eyebrow">Sentence Bank</p>
+      <h2>能直接搬上考场的句子</h2>
+      <p class="muted">下面每一句都出自这 9 篇范文。背句型而不是背整篇——换主题时只换名词，骨架不动。</p>
+    </div>
+    <div id="patternsBox"></div>
+  </section>
+
+  <!-- ===== 骨架 ===== -->
+  <section class="view" id="view-frame">
+    <div class="flash-head" style="margin-bottom:22px">
+      <p class="eyebrow">The Frame</p>
+      <h2>30 分钟怎么分，三段各写什么</h2>
+      <p class="muted">3 分钟审题 → 22 分钟写 → 5 分钟检查。150—200 词，三段，一段一个功能。</p>
+    </div>
+    <div class="framegrid" id="frameGrid"></div>
+
+    <h2 class="section-title">交卷前必查四项</h2>
+    <div class="checkgrid" id="checkGrid"></div>
+
+    <h2 class="section-title">三个最容易白丢的分</h2>
+    <div class="checkgrid">
+      <div class="chk"><b>把首句改写成自己的话</b><span>题目写着 You should copy the sentence given in quotes——照抄是硬要求，改写直接违规。老老实实抄，标点都别动。</span></div>
+      <div class="chk"><b>通篇只有口号，没有一个例子</b><span>“very important / should work hard” 连写三句也不给分。每段至少一个带细节的例子：谁、什么时候、做了什么、结果如何。</span></div>
+      <div class="chk"><b>字数越界</b><span>少于 150 内容单薄，超过 200 直接违规。写完数一遍，超了就砍例子里的修饰语，别砍论点。</span></div>
+      <div class="chk"><b>结尾复述首句</b><span>把第一句原样搬到最后一段，等于告诉阅卷人你没话说了。换句式重申：the more..., the more... / Only by... can we...</span></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p class="no-print"><b>CET-6 写作真题 · 2025—2026</b> ｜ 9 套真题 · 9 篇范文 · 全文中译 · <span id="footPatterns">0</span> 条可套句型</p>
+  <p class="no-print">题面取自公开真题整理；范文与中译按该主题独立撰写，用于对照背诵。学习进度存在本机浏览器里，换设备不同步。</p>
+  <p class="no-print" style="opacity:.7">快捷键：<b>/</b> 搜索 · <b>Esc</b> 清空 · <b>T</b> 切换主题</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = {"papers": [{"id": "p2506a", "period": "2025 年 6 月", "pk": "2025-06", "setno": "第 1 套", "topic": "求职门槛升高，应及早为职业做准备", "sentence": "As requirements for job applications are getting increasingly higher, college students ought to be better prepared for their future career.", "sentenceZh": "随着求职要求越来越高，大学生理应为未来的职业生涯做更充分的准备。", "essay": "As requirements for job applications are getting increasingly higher, college students ought to be better prepared for their future career. In an era when employers demand not only a diploma but also practical competence, waiting until graduation to think about work is simply too late.\n\nThere are concrete steps every student can take. To begin with, obtaining relevant certificates and mastering professional skills builds a solid foundation. Last summer, for instance, I taught myself data analysis and earned a certificate, which later helped me stand out in an internship interview. What is more, internships offer irreplaceable experience: by working in a real company, students learn how a workplace actually operates and discover which career truly suits them. Such preparation turns abstract knowledge into employable ability.\n\nIn conclusion, the fiercer competition becomes, the more valuable early preparation is. Therefore, college students should seize every chance to enrich their skills and experience, so that when opportunity knocks, they are ready to open the door.", "essayZh": "随着求职要求越来越高，大学生理应为未来的职业生涯做更充分的准备。在一个雇主不仅看重文凭、更看重实际能力的时代，等到毕业才去考虑工作的事，实在太晚了。\n\n每个学生都能采取一些具体的行动。首先，考取相关证书、掌握专业技能，能打下坚实的基础。比如去年夏天，我自学了数据分析并考取了证书，这后来帮助我在一次实习面试中脱颖而出。此外，实习能提供无可替代的经验：在真实的公司里工作，学生才能了解职场究竟如何运转，并发现自己真正适合的职业。这样的准备，能把抽象的知识转化为可就业的能力。\n\n总之，竞争越激烈，及早准备就越有价值。因此，大学生应抓住每一个机会去充实自己的技能与经验，这样当机会来敲门时，他们已经做好了开门的准备。", "points": "首句续写型议论文。首句必须一字不改抄在最前（题目硬性要求 copy the sentence given in quotes）。中心已被首句锁定，全篇只回答“该怎样准备”：一是考证＋练专业技能，二是实习攒真实职场经验，各配一个例子。最容易跑偏的是大谈就业形势有多严峻，却始终没落到学生的具体行动上。"}, {"id": "p2506b", "period": "2025 年 6 月", "pk": "2025-06", "setno": "第 2 套", "topic": "社交媒体应恰当且负责任地使用", "sentence": "As social media is used more and more extensively, there is a growing awareness of the importance of using it properly and responsibly.", "sentenceZh": "随着社交媒体的使用越来越广泛，人们越来越意识到恰当且负责任地使用它的重要性。", "essay": "As social media is used more and more extensively, there is a growing awareness of the importance of using it properly and responsibly. Platforms such as WeChat and Weibo have become part of daily life, yet the way we behave online shapes both our own reputation and the wider community.\n\nTo use social media responsibly, we should verify information before sharing it and treat others with respect. This is because a single careless post can spread misinformation within minutes. A case in point is my own experience: last year I nearly forwarded a false rumour about a campus event, but a quick check revealed it was fake. Had I shared it, I would have misled hundreds of classmates.\n\nTherefore, using social media properly is not a trivial habit but a genuine responsibility. If each of us pauses to think before posting, the online world can become a place of trust rather than confusion. Only in this way can we truly enjoy the benefits that technology offers.", "essayZh": "随着社交媒体的使用越来越广泛，人们越来越意识到恰当且负责任地使用它的重要性。像微信和微博这样的平台已经成为日常生活的一部分，然而我们在网上的言行既塑造着我们自己的声誉，也影响着更大的社区。\n\n要负责任地使用社交媒体，我们应当在分享信息前先加以核实，并尊重他人。这是因为一条草率的帖子几分钟之内就能传播不实信息。我自己的经历便是一例：去年我差点转发了一条关于校园活动的虚假谣言，但快速核实后发现它是假的。如果我当时转发了，就会误导数百名同学。\n\n因此，恰当地使用社交媒体不是一个无关紧要的习惯，而是一份实实在在的责任。如果我们每个人在发帖前都停下来想一想，网络世界就能成为一个充满信任而非混乱的地方。唯有如此，我们才能真正享受科技带来的益处。", "points": "限定词是 properly and responsibly——写“该怎样负责地用”，而不是“该不该用”，更不要写成社交媒体利弊大论。主体段一条具体做法（转发前核实、尊重他人）＋一个亲身经历即可撑起全篇。Had I shared it, I would have... 这类虚拟倒装是可靠的语言亮点。"}, {"id": "p2506c", "period": "2025 年 6 月", "pk": "2025-06", "setno": "第 3 套", "topic": "AI 普及引发创造力削弱的担忧", "sentence": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity.", "sentenceZh": "随着人工智能技术应用的日益普及，人们越来越担忧它可能会对人类的创造力产生负面影响。", "essay": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity. In my view, this worry is well-grounded, for excessive reliance on AI can gradually dull our capacity to think and create independently.\n\nThe reason is straightforward. Creativity is a muscle that strengthens only through active practice. When we ask AI to generate essays, ideas, or solutions at the click of a button, we skip the very struggle that sparks original thinking. Take my own experience as an example. Last semester, I turned to an AI tool whenever an assignment felt difficult. Although the drafts came quickly, I soon realized that my mind had grown lazy: I could no longer brainstorm freely, and my writing lost its personal voice.\n\nTherefore, the concern deserves our serious attention. AI should serve as a helpful assistant rather than a replacement for our own minds. Only by keeping our thinking active can we ensure that technology enriches, rather than erodes, human creativity.", "essayZh": "随着人工智能技术应用的日益普及，人们越来越担忧它可能会对人类的创造力产生负面影响。在我看来，这种担忧不无道理，因为过度依赖人工智能会逐渐削弱我们独立思考和创造的能力。\n\n原因很简单。创造力就像一块肌肉，只有通过主动练习才会变强。当我们一键让人工智能生成文章、点子或解决方案时，我们恰恰跳过了那段激发原创思维的艰难摸索。以我自己的经历为例。上学期，每当作业感到棘手，我就求助于一款人工智能工具。虽然草稿来得很快，但我很快意识到自己的头脑变懒了：我再也无法自由地进行头脑风暴，我的文字也失去了个人风格。\n\n因此，这种担忧值得我们认真对待。人工智能应当充当有益的助手，而不是取代我们自己的头脑。唯有保持思考的活跃，我们才能确保技术滋养而非侵蚀人类的创造力。", "points": "三段式：认同担忧并给出总理由 → 讲机制（创造力靠“挣扎”生长）＋亲身经历 → 给对策（AI 当助手不当替身）。立场必须贯穿始终，结尾不能倒戈去夸 AI 万能。Although / Only by 倒装两处足以制造句式变化。"}, {"id": "p2512a", "period": "2025 年 12 月", "pk": "2025-12", "setno": "第 1 套", "topic": "为中国梦奋斗，青年拥有更多机会", "sentence": "While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.", "sentenceZh": "在为中国梦奋斗的同时，年轻人享有更多实现自我价值的机会。", "essay": "While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth. As the nation advances, doors that were once closed are swinging open for the younger generation. Specifically, the rapid growth of technology, education and entrepreneurship offers a broad stage on which youth can turn their talents into real contributions.\n\nThese opportunities become meaningful only when young people seize them actively. Take my cousin as an example: instead of chasing a comfortable office job, she founded a start-up that brings online courses to rural children. For instance, thousands of students now learn from teachers they could never have met, and she has found genuine value in her work. In this way, personal ambition and national progress reinforce each other.\n\nIn a word, the Chinese Dream is not a distant slogan but a living platform that lets every young person shine. As long as we combine individual effort with the tide of the times, we can both realize our self-worth and push the country forward.", "essayZh": "在为中国梦奋斗的同时，年轻人享有更多实现自我价值的机会。随着国家的发展，曾经紧闭的大门正向年青一代敞开。具体来说，科技、教育与创业的迅速成长，提供了一个广阔的舞台，让青年得以把才华转化为切实的贡献。\n\n这些机会只有在青年主动抓住时才有意义。以我的表姐为例：她没有去追求一份安稳的办公室工作，而是创办了一家为乡村孩子送去网络课程的初创企业。举例来说，如今成千上万的学生得以师从他们本来永远无法遇见的老师，而她也在工作中找到了真正的价值。就这样，个人抱负与国家进步彼此成就。\n\n总而言之，中国梦不是一句遥远的口号，而是一个让每个年轻人都能发光的鲜活舞台。只要我们把个人的努力汇入时代的潮流，就既能实现自我价值，又能推动国家前行。", "points": "宏大主题最容易写空。破法有两条：一是把机会“具体化”到科技、教育、创业三个领域；二是必须落到一个具体的人（表姐创业做乡村网课）。关键词搭配要准：realize one's self-worth、seize opportunities，别写 young people enjoys 这类主谓不一致。"}, {"id": "p2512b", "period": "2025 年 12 月", "pk": "2025-12", "setno": "第 2 套", "topic": "教师深刻影响学业与人格发展", "sentence": "It is believed that teachers can exert a profound influence on their students' academic pursuit and personal development.", "sentenceZh": "人们普遍认为，教师能对学生的学业追求和人格发展产生深远的影响。", "essay": "It is believed that teachers can exert a profound influence on their students' academic pursuit and personal development. Having spent years in classrooms, I firmly agree that a dedicated teacher shapes not only what we learn but also who we become.\n\nOn the one hand, teachers guide our academic growth. My high-school chemistry teacher, Mr. Li, turned a subject I once dreaded into my favourite one. By designing vivid experiments and patiently answering my endless questions, he inspired me to pursue science and eventually major in it at university. On the other hand, teachers mould our character. Through his fairness and honesty, Mr. Li taught me to value integrity over easy shortcuts, a lesson that still steers my decisions today.\n\nIn conclusion, a good teacher enlightens the mind and cultivates the heart at the same time. Their influence, though quiet and gradual, reaches far beyond examinations and often lasts a whole lifetime.", "essayZh": "人们普遍认为，教师能对学生的学业追求和人格发展产生深远的影响。在课堂里度过多年之后，我坚定地赞同这一点：一位敬业的老师塑造的，不仅是我们学到了什么，更是我们成为了什么样的人。\n\n一方面，教师引领我们的学业成长。我高中的化学老师李老师，把一门我曾经害怕的学科变成了我的最爱。他设计生动的实验，耐心回答我层出不穷的问题，激励我去追求科学，最终让我在大学里选择了它作为专业。另一方面，教师塑造我们的品格。凭借他的公正与诚实，李老师教会我看重正直、不走投机取巧的捷径——这个道理至今仍在指引我的抉择。\n\n总之，一位好老师同时启迪头脑、滋养心灵。他们的影响虽然安静而渐进，却远远超越考试，往往伴随人的一生。", "points": "双线题：academic pursuit 与 personal development 一条都不能少，少一条即覆盖不全。用同一位老师（李老师）同时撑两条线，例子更聚焦。语言上把 profound influence 落成具体动作——inspired、mould、enlightens、cultivates，避免只写 teachers are very important。"}, {"id": "p2512c", "period": "2025 年 12 月", "pk": "2025-12", "setno": "第 3 套", "topic": "竞争加剧，大学生应备战各种挑战", "sentence": "Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges.", "sentenceZh": "生活在一个竞争日益激烈的世界里，大学生应当更好地武装自己，去迎接各种挑战。", "essay": "Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges. This preparation is no longer optional but essential, for those who wait passively will inevitably be left behind.\n\nTo begin with, students ought to equip themselves with solid knowledge and practical skills rather than merely chasing high marks. For instance, in today's fierce job market, employers value candidates who can communicate, cooperate and solve real problems. What is more, developing a resilient mindset matters just as much. I still remember failing my first internship interview; instead of giving up, I reflected on my weaknesses, practised repeatedly, and finally secured a position the next semester. That experience taught me that challenges are conquered by those who keep improving.\n\nTherefore, it is high time that college students stopped drifting and started planning ahead. By strengthening both our abilities and our willpower, we can turn the pressure of competition into a driving force and stride confidently into the future.", "essayZh": "生活在一个竞争日益激烈的世界里，大学生应当更好地武装自己，去迎接各种挑战。这种准备不再是可有可无，而是不可或缺的，因为那些被动等待的人终将被甩在后面。\n\n首先，学生应当用扎实的知识和实用的技能武装自己，而不是一味追求高分。例如，在当今竞争激烈的就业市场，用人单位看重的是能够沟通、协作并解决实际问题的求职者。此外，培养一种坚韧的心态同样重要。我至今记得第一次实习面试失利；我没有放弃，而是反思自己的不足，反复练习，终于在下个学期争取到了一个职位。那段经历让我明白：挑战属于那些不断进步的人。\n\n因此，大学生该停止随波逐流、开始提前规划了。通过同时强化我们的能力与意志，我们就能把竞争的压力转化为前进的动力，自信地大步迈向未来。", "points": "与 2025 年 6 月第 1 套同属“备战”母题，但落点不同：这套偏“能力＋心态”双要点。开头照抄后要立刻把“准备”定性为不可或缺，再分两层展开。it is high time that + 过去式（stopped / started）是结尾提分的可靠句式。"}, {"id": "p2606a", "period": "2026 年 6 月", "pk": "2026-06", "setno": "第 1 套", "topic": "城市化下居民应更热爱自然", "sentence": "With the trend of Urbanization, it is vitally important for city residents to develop a stronger love for Nature.", "sentenceZh": "随着城市化的趋势，城市居民培养对自然更深厚的热爱至关重要。", "essay": "With the trend of Urbanization, it is vitally important for city residents to develop a stronger love for Nature. As concrete forests expand, many urban dwellers rarely feel the breeze, hear birds, or touch soil. A stronger bond with nature is not a luxury; it is essential for mental and physical well-being in an increasingly artificial environment.\n\nOne practical way to cultivate this love is to make nature part of daily routines. For example, residents can walk in nearby parks, grow plants on balconies, or join community gardening projects. These activities reconnect people with the living world. Last year, I started visiting a small riverbank park every weekend. Watching seasons change there reduced my stress and made me more aware of environmental protection.\n\nTherefore, city governments and individuals should work together to create more green spaces and spend time in them. Only by integrating nature into urban life can residents truly develop a stronger love for it and build healthier cities for future generations.", "essayZh": "随着城市化的趋势，城市居民培养对自然更深厚的热爱至关重要。随着混凝土森林的扩张，许多城市居民很少感受到微风、听到鸟鸣或触摸土壤。在日益人造化的环境中，对自然的更紧密联系不是奢侈品，而是身心健康的必需品。\n\n培养这种热爱的一个实用方法是让自然成为日常生活的一部分。例如，居民可以在附近公园散步、在阳台种植植物或参加社区园艺项目。这些活动使人们重新与有生命的世界连接。去年，我开始每个周末去一个小河岸公园。在那里观察季节变化减轻了我的压力，也使我更关注环境保护。\n\n因此，城市政府和个人应共同努力创造更多绿色空间，并花时间置身其中。只有将自然融入城市生活，居民才能真正培养更深厚的热爱，并为后代建设更健康的城市。", "points": "必须咬住 Urbanization 这个前提，写成泛泛的环保作文就跑题。链条是“城市化→人远离自然→日常亲近自然→政府与个人共建绿地”。concrete forests（水泥森林）、not a luxury but essential 是可用的表达；结尾 Only by 倒装收束。"}, {"id": "p2606b", "period": "2026 年 6 月", "pk": "2026-06", "setno": "第 2 套", "topic": "社会发展需提升青年责任感", "sentence": "In an era of rapid social development, it is vitally important to enhance young people's sense of responsibility.", "sentenceZh": "在社会快速发展的时代，提升年轻人的责任感至关重要。", "essay": "In an era of rapid social development, it is vitally important to enhance young people's sense of responsibility. As society changes at an unprecedented pace, young people often face distractions and pressures that weaken their commitment to family, community, and the future. Without a strong sense of responsibility, they may become self-centered and short-sighted.\n\nThe decline of responsibility among youth is partly caused by the instant gratification culture brought by technology and social media. Many young people are used to receiving immediate rewards and may avoid duties that require long-term effort. To address this problem, schools and families should work together to cultivate accountability through real tasks and role models. For example, involving students in community service can help them understand the value of contributing to society.\n\nIn conclusion, enhancing young people's sense of responsibility is not only a personal virtue but also a social necessity. Only when the younger generation takes responsibility seriously can society achieve sustainable development and harmony.", "essayZh": "在社会快速发展的时代，提升年轻人的责任感至关重要。随着社会以前所未有的速度变化，年轻人常常面临分散注意力和压力，这些因素削弱了他们对家庭、社区和未来的承诺。如果没有强烈的责任感，他们可能会变得以自我为中心、目光短浅。\n\n年轻人责任感的下降，部分是由科技和社交媒体带来的即时满足文化造成的。许多年轻人习惯于获得即时回报，可能会回避需要长期付出的职责。为解决这一问题，学校和家庭应共同努力，通过真实任务和榜样示范来培养责任意识。例如，让学生参与社区服务，可以帮助他们理解为社会做贡献的价值。\n\n总之，提升年轻人的责任感不仅是个人美德，也是社会必需。只有当年轻一代认真对待责任时，社会才能实现可持续发展与和谐。", "points": "核心是 sense of responsibility（内在的责任意识），不是把“该承担哪些责任”罗列一遍。结构走“问题—原因—对策—意义”：即时满足文化削弱责任感 → 家校用真实任务与榜样培养 → 责任感是个人美德更是社会必需。抽象名词搭配要稳：instant gratification、cultivate accountability、sustainable development。"}, {"id": "p2606c", "period": "2026 年 6 月", "pk": "2026-06", "setno": "第 3 套", "topic": "全球化下理解传统以立自信", "sentence": "Faced with growing globalization, students realize that a deep understanding of traditional Chinese culture helps cultivate cultural confidence.", "sentenceZh": "面对日益增长的全球化，学生们意识到深入理解中国传统文化有助于培养文化自信。", "essay": "Faced with growing globalization, students realize that a deep understanding of traditional Chinese culture helps cultivate cultural confidence. In an age when Western brands, movies and festivals flood daily life, many young people begin to look back at their own roots. They find that cultural confidence cannot be borrowed from outside; it must grow from real knowledge of what their ancestors created.\n\nThe reason is not hard to understand. Globalization exposes us to different values, yet it also makes us question who we are. Only by learning the ideas behind Confucianism, the beauty of calligraphy, or the spirit of traditional festivals can we answer that question with pride. Take the Spring Festival as an example: those who understand its meaning of reunion and renewal celebrate it not out of habit, but out of identity.\n\nTherefore, college students should actively read classics, visit museums and practice folk arts. The deeper we understand traditional Chinese culture, the more confident we become in facing the world.", "essayZh": "面对日益增长的全球化，学生们意识到深入理解中国传统文化有助于培养文化自信。在这个西方品牌、电影和节日充斥着日常生活的时代，许多年轻人开始回望自己的文化根脉。他们发现文化自信无法从外界借来，而必须建立在对先辈所创造文化的真正了解之上。\n\n其原因不难理解。全球化让我们接触到不同的价值观，但也让我们反思自己是谁。只有了解儒家思想背后的理念、书法之美或传统节日的精神，我们才能自豪地回答这个问题。以春节为例：真正理解其团圆与更新内涵的人，庆祝春节不是出于习惯，而是出于身份认同。\n\n因此，大学生应积极阅读经典、参观博物馆并参与民俗艺术实践。我们对中国传统文化理解得越深入，在面对世界时就越自信。", "points": "三个关键词必须同时出现并串成因果链：globalization → traditional Chinese culture → cultural confidence。文化自信≠排外，写成“抵制西方文化”就偏了；正确姿态是“懂自己的根，同时向世界开放”。The deeper..., the more confident... 是比较级递进收尾的稳妥写法。"}], "patterns": [{"group": "开篇定调", "hint": "抄完首句之后的第一句，决定阅卷人对你的第一印象", "items": [{"en": "In an era when employers demand not only a diploma but also practical competence, waiting until graduation to think about work is simply too late.", "zh": "用“在一个……的时代”逼出紧迫感：把话题钉死在一个具体背景里，立场自然浮出来。", "src": "2025.6 第 1 套"}, {"en": "As concrete forests expand, many urban dwellers rarely feel the breeze, hear birds, or touch soil.", "zh": "现象铺陈：三连具体动作（感受微风 / 听鸟鸣 / 摸土壤）比一句 abstract 的“人远离自然”有力得多。", "src": "2026.6 第 1 套"}, {"en": "In my view, this worry is well-grounded, for excessive reliance on AI can gradually dull our capacity to think and create independently.", "zh": "表态＋预告理由：一句同时完成“我站哪边”和“为什么”，避免空洞的 I think it is very important。", "src": "2025.6 第 3 套"}, {"en": "Having spent years in classrooms, I firmly agree that a dedicated teacher shapes not only what we learn but also who we become.", "zh": "用亲身经历给自己的立场背书，再用 not only... but also 把两条线一次预埋。", "src": "2025.12 第 2 套"}]}, {"group": "分层推进", "hint": "主体段的骨架，决定结构分", "items": [{"en": "To begin with, ... What is more, ...", "zh": "两个要点分层的标准配置，比 firstly / secondly 更书面。", "src": "2025.6 第 1 套 · 2025.12 第 3 套"}, {"en": "On the one hand, teachers guide our academic growth. On the other hand, teachers mould our character.", "zh": "双线题专用：一条线一段话，两边用同一句式起头，结构一眼可见。", "src": "2025.12 第 2 套"}, {"en": "The reason is straightforward. / The reason is not hard to understand.", "zh": "独立成句的“原因很简单”，把观点段和论证段利落地切开。", "src": "2025.6 第 3 套 · 2026.6 第 3 套"}, {"en": "These opportunities become meaningful only when young people seize them actively.", "zh": "only when 条件句做主题句：先给条件，再给结论，句子自带推进力。", "src": "2025.12 第 1 套"}]}, {"group": "举例坐实", "hint": "没有例子的段落一律算空喊，这是最容易丢分的地方", "items": [{"en": "Last summer, for instance, I taught myself data analysis and earned a certificate, which later helped me stand out in an internship interview.", "zh": "个人经历公式：时间 + 做了什么 + which 引出后续好处。一句顶三句。", "src": "2025.6 第 1 套"}, {"en": "A case in point is my own experience: last year I nearly forwarded a false rumour about a campus event, but a quick check revealed it was fake.", "zh": "A case in point 领出亲身经历，再用 but 制造一次反转，例子立刻有记忆点。", "src": "2025.6 第 2 套"}, {"en": "Take the Spring Festival as an example: those who understand its meaning of reunion and renewal celebrate it not out of habit, but out of identity.", "zh": "Take ... as an example + not out of A but out of B：把“习惯”升格成“认同”。", "src": "2026.6 第 3 套"}, {"en": "Take my cousin as an example: instead of chasing a comfortable office job, she founded a start-up that brings online courses to rural children.", "zh": "宏大主题必备：必须落到一个具体的人。instead of 一句同时交代“她没选什么”。", "src": "2025.12 第 1 套"}]}, {"group": "因果与让步", "hint": "让论证有层次，也是句式多样性的主要来源", "items": [{"en": "This is because a single careless post can spread misinformation within minutes.", "zh": "This is because 直接给因，比 because 从句更强调。", "src": "2025.6 第 2 套"}, {"en": "Globalization exposes us to different values, yet it also makes us question who we are.", "zh": ", yet it also ... 先承认一面，再翻出另一面，比 but 更书面。", "src": "2026.6 第 3 套"}, {"en": "Although the drafts came quickly, I soon realized that my mind had grown lazy.", "zh": "让步转折：前半承认便利，后半转出代价——这正是六级作文最讨喜的思辨感。", "src": "2025.6 第 3 套"}, {"en": "Had I shared it, I would have misled hundreds of classmates.", "zh": "虚拟语气倒装（Had I ... I would have ...）：全篇放一句就够，是可靠的语言亮点。", "src": "2025.6 第 2 套"}]}, {"group": "结论与升华", "hint": "最后 45 词，决定“及格”还是“好看”", "items": [{"en": "In conclusion, the fiercer competition becomes, the more valuable early preparation is.", "zh": "the + 比较级, the + 比较级：把立场推进一层，而不是复述首句。", "src": "2025.6 第 1 套"}, {"en": "Therefore, it is high time that college students stopped drifting and started planning ahead.", "zh": "it is high time that + 过去式（stopped / started）：呼吁力度强，且是固定考点句式。", "src": "2025.12 第 3 套"}, {"en": "Only by keeping our thinking active can we ensure that technology enriches, rather than erodes, human creativity.", "zh": "Only by ... can we ...：倒装＋rather than 对照，结尾最稳的收法。", "src": "2025.6 第 3 套"}, {"en": "The deeper we understand traditional Chinese culture, the more confident we become in facing the world.", "zh": "比较级递进收尾，同时把“个人行为”抬到“面对世界”的高度。", "src": "2026.6 第 3 套"}, {"en": "As long as we combine individual effort with the tide of the times, we can both realize our self-worth and push the country forward.", "zh": "As long as 条件句＋both...and，把个人与国家绑在一句里收束。", "src": "2025.12 第 1 套"}, {"en": "Only when the younger generation takes responsibility seriously can society achieve sustainable development and harmony.", "zh": "Only when ... can ...：把个人品质升格为社会必需，升华段的常用套路。", "src": "2026.6 第 2 套"}]}], "frame": [["第 1 段 · 照抄＋定调", "约 50 词 · 5 分钟", "原样抄下引号里的首句 —— 一字、一标点都不改。然后用一句过渡把话题收窄到你真正要论证的方向，再用一句亮明立场（可以顺带预告下面分几点）。<b>首句是题目送的，抄错直接扣分，这是最容易白丢的分。</b>"], ["第 2 段 · 论证主体", "约 90 词 · 15 分钟", "主题句（亮观点）→ 理由（The reason is straightforward. / This is because ...）→ 例子（For instance / Take ... as an example / A case in point is my own experience）→ 小结回扣（Such ... turns A into B）。两个要点用 To begin with / What is more 或 On the one hand / On the other hand 分层。"], ["第 3 段 · 重申＋升华", "约 45 词 · 5 分钟", "换一种说法重申立场（不要照搬首句）→ 给出对策或呼吁（Therefore, ... should ...）→ 用 the more..., the more... / Only by... can we... / it is high time that... 收尾，往前推一步。"]], "checks": [["首句逐词一致。", "把题目给的句子和你的第一句并排看，任何一个词的增删、顺序变化、标点改动都算违规。"], ["词数在 150—200 之间。", "9 篇范文 152—168 词。低于下限内容单薄，超过上限直接扣分。"], ["两个分论点都有具体例子。", "没有例子的段落一律算空喊；例子最好带时间、地点、哪个人的细节。"], ["结尾没有复述首句。", "换成 the more..., the more... 或 Only by... 的句式，把立场推进一层。"]]};
+const DPRE = 'Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence "';
+const DPOST = '" You can make comments, cite examples or use your personal experiences to develop your essay. '
+            + 'You should write at least 150 words but no more than 200 words. '
+            + 'You should copy the sentence given in quotes at the beginning of your essay.';
+
+const LS = {
+  done: 'cet6w-done', cn: 'cet6w-cn', fs: 'cet6w-fs', theme: 'cet6w-theme'
+};
+const read = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } };
+const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+let done = new Set(read(LS.done, []));
+let showCn = read(LS.cn, true);
+let scale = read(LS.fs, 1);
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const paras = t => t.split(/\n{2,}/).map(p => `<p>${esc(p.trim())}</p>`).join('');
+
+/* ---------- 真题卡片 ---------- */
+function card(p) {
+  const isDone = done.has(p.id);
+  const w = p.essay.trim().split(/\s+/).length;
+  return `<article class="ecard${isDone ? ' is-done' : ''}" data-id="${p.id}" data-pk="${p.pk}" id="${p.id}">
+    <div class="ecard-top">
+      <span class="etag">${p.period}</span>
+      <span class="etag etag-2">${p.setno}</span>
+      <span class="ewords">${w} 词</span>
+      <div class="ecard-tools">
+        <button class="ebtn" data-copy="${p.id}" title="复制首句">抄首句</button>
+        <button class="ebtn${isDone ? ' on' : ''}" data-done="${p.id}">${isDone ? '✓ 已背' : '标记已背'}</button>
+      </div>
+    </div>
+    <h3 class="etopic">${esc(p.topic)}</h3>
+    <blockquote class="esent">${esc(p.sentence)}</blockquote>
+
+    <div class="esec">
+      <div class="ek">题目原文</div>
+      <div class="edir">${esc(DPRE)}<b>${esc(p.sentence)}</b>${esc(DPOST)}</div>
+    </div>
+
+    <div class="esec is-cn">
+      <div class="ek">题目翻译</div>
+      <p>本部分你有 30 分钟，写一篇以“${esc(p.sentenceZh)}”开头的短文。你可以发表评论、引用事例，或结合个人经历来展开文章。字数应不少于 150 词、不超过 200 词。你必须把引号中的句子抄在文章开头。</p>
+    </div>
+
+    <div class="esec">
+      <div class="ek">参考范文 · ${w} 词</div>
+      <div class="essay">${paras(p.essay)}</div>
+    </div>
+
+    <div class="esec is-cn">
+      <div class="ek">范文翻译</div>
+      <div class="essay-zh">${paras(p.essayZh)}</div>
+    </div>
+
+    <details class="enote">
+      <summary>审题要点</summary>
+      <p>${esc(p.points)}</p>
+    </details>
+  </article>`;
+}
+
+const grid = document.getElementById('essays');
+const papers = DATA.papers;
+
+function render() {
+  const kw = document.getElementById('search').value.trim().toLowerCase();
+  const filter = document.querySelector('#filters .chip.is-active').dataset.filter;
+  const list = papers.filter(p => {
+    if (filter === 'done' && !done.has(p.id)) return false;
+    if (filter === 'todo' && done.has(p.id)) return false;
+    if (filter !== 'all' && filter !== 'done' && filter !== 'todo' && p.pk !== filter) return false;
+    if (!kw) return true;
+    const hay = [p.topic, p.sentence, p.sentenceZh, p.essay, p.essayZh, p.points].join(' ').toLowerCase();
+    return hay.includes(kw);
+  });
+  grid.innerHTML = list.map(card).join('');
+  document.getElementById('resultCount').textContent = list.length;
+  document.getElementById('resultHint').textContent =
+    list.length === 0 ? '换个关键词试试' : (kw ? '匹配结果' : '全部真题');
+}
+
+/* ---------- 进度 ---------- */
+function syncProgress() {
+  const n = done.size, total = papers.length;
+  const pct = Math.round(n / total * 100);
+  document.getElementById('ring').style.setProperty('--p', pct);
+  document.getElementById('ringNum').textContent = pct + '%';
+  document.getElementById('statDone').textContent = n;
+}
+
+/* ---------- 交互 ---------- */
+document.addEventListener('click', ev => {
+  const cp = ev.target.closest('[data-copy]');
+  if (cp) {
+    const p = papers.find(x => x.id === cp.dataset.copy);
+    copy(p.sentence);
+    return;
+  }
+  const dn = ev.target.closest('[data-done]');
+  if (dn) {
+    const id = dn.dataset.done;
+    if (done.has(id)) done.delete(id); else done.add(id);
+    write(LS.done, [...done]);
+    dn.classList.toggle('on', done.has(id));
+    dn.textContent = done.has(id) ? '✓ 已背' : '标记已背';
+    dn.closest('.ecard').classList.toggle('is-done', done.has(id));
+    syncProgress();
+    return;
+  }
+});
+
+function copy(text) {
+  const ok = () => toast('首句已复制，粘贴到开头别改一个字');
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(ok).catch(() => fallback());
+  } else fallback();
+  function fallback() {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); ok(); } catch (e) { toast('复制失败，手动选中吧'); }
+    document.body.removeChild(ta);
+  }
+}
+
+let toastTimer;
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 1900);
+}
+
+/* tabs */
+function showView(v, push) {
+  document.querySelectorAll('#tabs .tab').forEach(b => b.classList.toggle('is-active', b.dataset.view === v));
+  document.querySelectorAll('.view').forEach(s => s.classList.toggle('is-active', s.id === 'view-' + v));
+  if (push) { try { history.replaceState(null, '', '#' + v); } catch (e) {} }
+}
+document.querySelectorAll('#tabs .tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    showView(btn.dataset.view, true);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+
+/* 搜索 / 筛选 */
+const search = document.getElementById('search');
+const clearBtn = document.getElementById('searchClear');
+search.addEventListener('input', () => { clearBtn.hidden = !search.value; render(); });
+clearBtn.addEventListener('click', () => { search.value = ''; clearBtn.hidden = true; render(); search.focus(); });
+document.querySelectorAll('#filters .chip').forEach(c => {
+  c.addEventListener('click', () => {
+    document.querySelectorAll('#filters .chip').forEach(x => x.classList.toggle('is-active', x === c));
+    render();
+  });
+});
+
+/* 译文开关 */
+const cnToggle = document.getElementById('cnToggle');
+function applyCn() {
+  document.body.classList.toggle('cn-off', !showCn);
+  cnToggle.checked = showCn;
+}
+cnToggle.addEventListener('change', () => { showCn = cnToggle.checked; write(LS.cn, showCn); applyCn(); });
+
+/* 字号 */
+function applyScale() {
+  document.documentElement.style.setProperty('--essay-scale', scale.toFixed(2));
+}
+document.getElementById('fsUp').addEventListener('click', () => { scale = Math.min(1.35, scale + 0.08); write(LS.fs, scale); applyScale(); });
+document.getElementById('fsDown').addEventListener('click', () => { scale = Math.max(0.85, scale - 0.08); write(LS.fs, scale); applyScale(); });
+
+/* 主题 */
+function applyTheme(t) {
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeIcon').textContent = t === 'dark' ? '☀' : '◐';
+  const m = document.querySelector('meta[name="theme-color"]');
+  if (m) m.setAttribute('content', t === 'dark' ? '#14130f' : '#f5f1e8');
+}
+let theme = read(LS.theme, 'light');
+applyTheme(theme);
+document.getElementById('themeBtn').addEventListener('click', () => {
+  theme = theme === 'dark' ? 'light' : 'dark';
+  write(LS.theme, theme); applyTheme(theme);
+});
+
+/* hero 按钮 */
+document.getElementById('heroStart').addEventListener('click', () => {
+  const last = papers[papers.length - 1];
+  const el = document.getElementById(last.id);
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+document.getElementById('heroPatterns').addEventListener('click', () => {
+  document.querySelector('#tabs .tab[data-view="patterns"]').click();
+});
+document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+/* 键盘 */
+document.addEventListener('keydown', e => {
+  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((e.target.tagName || ''));
+  if (e.key === '/' && !typing) { e.preventDefault(); search.focus(); }
+  if (e.key === 'Escape' && typing) { search.value = ''; clearBtn.hidden = true; render(); search.blur(); }
+  if ((e.key === 't' || e.key === 'T') && !typing) document.getElementById('themeBtn').click();
+});
+
+/* ---------- 句型库 / 骨架 ---------- */
+document.getElementById('patternsBox').innerHTML = DATA.patterns.map(g => `
+  <div class="pgroup">
+    <div class="pgroup-head"><h3>${esc(g.group)}</h3><span>${esc(g.hint)}</span></div>
+    <ul class="plist">
+      ${g.items.map(it => `<li>
+        <span class="pen">${esc(it.en)}</span>
+        <span class="pzh">${esc(it.zh)}</span>
+        <span class="psrc">${esc(it.src)}</span>
+      </li>`).join('')}
+    </ul>
+  </div>`).join('');
+
+document.getElementById('frameGrid').innerHTML = DATA.frame.map(([title, meta, body], i) => `
+  <div class="fcard">
+    <span class="fnum">0${i + 1}</span>
+    <h3>${esc(title)}</h3>
+    <div class="fmeta">${esc(meta)}</div>
+    <p>${body}</p>
+  </div>`).join('');
+
+document.getElementById('checkGrid').innerHTML = DATA.checks.map(([b, s]) => `
+  <div class="chk"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+/* ---------- 初始化 ---------- */
+const totalWords = papers.reduce((a, p) => a + p.essay.trim().split(/\s+/).length, 0);
+document.getElementById('statWords').textContent = Math.round(totalWords / papers.length);
+const nPat = DATA.patterns.reduce((a, g) => a + g.items.length, 0);
+document.getElementById('statPatterns').textContent = nPat;
+document.getElementById('footPatterns').textContent = nPat;
+document.getElementById('heroTip').innerHTML =
+  '所有 9 道题都写着 <b>You should copy the sentence given in quotes</b> —— 首句原样照抄，抄错直接扣分。';
+
+applyCn(); applyScale(); syncProgress(); render();
+(function () {
+  const h = (location.hash || '').slice(1);
+  if (h === 'patterns' || h === 'frame' || h === 'papers') {
+    showView(h, false);
+    window.scrollTo(0, 0);
+    window.addEventListener('load', () => window.scrollTo(0, 0));
+  }
+})();
+</script>
+</body>
+</html>
